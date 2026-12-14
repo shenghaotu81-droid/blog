@@ -8,4 +8,4 @@ date: 2026-12-14
 >
 > — Richard Feynman
 
-![插图](/blog/assets/images/hello-world.jpg)
+![插图](/blog/assets/images/hello-world.jpg){: width="420" }
