@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "开篇：为什么写博客"
+title: "HELLO BLOG"
 date: 2026-12-14
 ---
 
